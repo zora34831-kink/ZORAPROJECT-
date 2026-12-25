@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#09090D"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ZORAPROJECT"
+            android:textColor="#FFFFFF"
+            android:textSize="29sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.06"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ANDROID DIAGNOSTIC LAB"
+            android:textColor="#B58AFF"
+            android:textSize="11sp"
+            android:letterSpacing="0.18"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nomor referensi pengujian"
+            android:textColor="#E8E4F0"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/phoneInput"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="9dp"
+            android:backgroundTint="#9162D8"
+            android:hint="Masukkan nomor untuk label lokal"
+            android:inputType="phone"
+            android:singleLine="true"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#77717F"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PILIH MODUL DIAGNOSTIK"
+            android:textColor="#B58AFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.12"
+            android:layout_marginTop="26dp"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/crashButton"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="CRASH HANDLING TEST"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#673AB7" />
+
+        <Button
+            android:id="@+id/recoveryButton"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="9dp"
+            android:text="ACTIVITY RECOVERY TEST"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#292333" />
+
+        <Button
+            android:id="@+id/jsButton"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="9dp"
+            android:text="JAVASCRIPT CHAT LOCK DEMO"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#292333" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delay (milidetik)"
+            android:textColor="#E8E4F0"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp" />
+
+        <EditText
+            android:id="@+id/delayInput"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Contoh: 1500"
+            android:inputType="number"
+            android:singleLine="true"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#77717F"
+            android:backgroundTint="#9162D8" />
+
+        <Button
+            android:id="@+id/delayButton"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="9dp"
+            android:text="JALANKAN DELAY TEST"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#673AB7" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LOG PENGUJIAN"
+            android:textColor="#B58AFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.12"
+            android:layout_marginTop="28dp" />
+
+        <TextView
+            android:id="@+id/logView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="150dp"
+            android:layout_marginTop="10dp"
+            android:padding="14dp"
+            android:background="#15131B"
+            android:text="ZORAPROJECT siap.
+"
+            android:textColor="#D7D0E2"
+            android:textSize="12sp"
+            android:fontFamily="monospace" />
+
+        <Button
+            android:id="@+id/clearButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:text="HAPUS LOG"
+            android:textColor="#DCCBFF"
+            android:backgroundTint="#292333" />
+    </LinearLayout>
+</ScrollView>
